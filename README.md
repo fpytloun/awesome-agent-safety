@@ -47,6 +47,7 @@ Tools that scan agent inputs/outputs for threats.
 Tools specifically for securing Model Context Protocol servers.
 
 - [Authensor MCP Gateway](https://github.com/authensor/authensor/tree/main/packages/mcp-server) - Policy enforcement proxy for MCP tool calls with approval workflows. MIT.
+- [Intaris](https://github.com/fpytloun/intaris) - MCP proxy with intent/action guardrails for controlling AI agent tool execution.
 - [mcp-context-protector](https://github.com/trailofbits/mcp-context-protector) - Trust-on-first-use pinning + injection scanning for MCP. Trail of Bits.
 - [MintMCP](https://www.mintmcp.com/) - Managed MCP gateway with OAuth/SSO and access controls (commercial).
 - [Operant AI](https://www.operant.ai/) - MCP gateway with Shadow Escape detection and runtime protection.
